@@ -1,0 +1,536 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09070E3E73FD5121D5F0E88D /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B22C5F302BC34FA9F47415 /* Components.swift */; };
+		1E3CBE0BB5E1BDD9B66E2B39 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F539D7FD5FF6300EB435163 /* Config.swift */; };
+		1EBAC2288610BAAB37199B39 /* Power.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C5D84E20D8A4444FA14388B /* Power.swift */; };
+		2E42A2AAAC5AB5C8A1EF345E /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49A69D7032CFF1B52582A77 /* WidgetViews.swift */; };
+		2FFC252FC9F04E251E2F798D /* GalleryKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = B67D5F4E299D063B5E886D7D /* GalleryKit.swift */; };
+		4209A032C6258436CB8EC522 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F539D7FD5FF6300EB435163 /* Config.swift */; };
+		59EEE4E27A5E4CA3E4B6F253 /* PocketDashWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E62A4464D85A6DFC7670B593 /* PocketDashWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6BD593B11C9133C6A1C1132E /* Widgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E77D7F30B94400FB6A31666 /* Widgets.swift */; };
+		7609FB850EE1CD71A8CF1353 /* Apps.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2795055D1F5E0496647D1E14 /* Apps.swift */; };
+		7AF6F420CD321F19D4DD379C /* GalleriesPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4F1B52AE1691B5795CC555A /* GalleriesPage.swift */; };
+		84F91BE82BEA8B09D1833A05 /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D49A69D7032CFF1B52582A77 /* WidgetViews.swift */; };
+		8F61C8146AA4BAB85990F2A8 /* HealthPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC749F69490C718998BB6D8E /* HealthPage.swift */; };
+		98EC4379AF89FBB4725C7348 /* GalleryBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06ADDC7A965811DC1B78F40D /* GalleryBrowser.swift */; };
+		A6F0326B50BE4BAEC0151E49 /* Viewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 495DA813ACE9B4C0EE937DA5 /* Viewer.swift */; };
+		AC17840763AC47221DE030DF /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84B22C5F302BC34FA9F47415 /* Components.swift */; };
+		AF71C630711D4D201986AAB9 /* WidgetRender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C14F42FF894C67D62614B6 /* WidgetRender.swift */; };
+		B0A320187E5D4BC46D02B1EC /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD35DECC4EB2933DCC6C3B96 /* Reminders.swift */; };
+		B6C02827529FD32EFB1A0A82 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79C7C22EB90A805B7EA2693A /* Store.swift */; };
+		BA17DABE468441CE680A7FF1 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79C7C22EB90A805B7EA2693A /* Store.swift */; };
+		BBBAB2EDBB264AB5FD78418F /* AlertsPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67B5822A1038AB058E4A5B89 /* AlertsPage.swift */; };
+		D0D28F73DF10007600C8F781 /* StoragePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = B49B3A5CA1AD4CF11A7F49FD /* StoragePage.swift */; };
+		D28FCA0AE3320E3482E77292 /* Controls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30725DFCDC11D1E171DC23E1 /* Controls.swift */; };
+		DA5C0654B7997779EC055174 /* ServerPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90491805285E5D879F08E4A8 /* ServerPage.swift */; };
+		EEC5F32979B99762A4E049BD /* Extend.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8210B72780A57F4F2C113F /* Extend.swift */; };
+		F087C5C532A2DA7EFB3CB744 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26FFF52EAF4C46B8E5CE707F /* App.swift */; };
+		FE6274769E09C100CE61326D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 919A9D1AAADB3853FA05E8A4 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		542E9231F64D6E072066CB4D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F364438849B313C7AE33060 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C30FAFBB3E39928D2DA778E4;
+			remoteInfo = PocketDashWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E381D699DC01D3024D09CC31 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				59EEE4E27A5E4CA3E4B6F253 /* PocketDashWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		06ADDC7A965811DC1B78F40D /* GalleryBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryBrowser.swift; sourceTree = "<group>"; };
+		0C5D84E20D8A4444FA14388B /* Power.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Power.swift; sourceTree = "<group>"; };
+		26FFF52EAF4C46B8E5CE707F /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		2795055D1F5E0496647D1E14 /* Apps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Apps.swift; sourceTree = "<group>"; };
+		2CFD51EB524C8958B8A40E6C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		30725DFCDC11D1E171DC23E1 /* Controls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Controls.swift; sourceTree = "<group>"; };
+		3E77D7F30B94400FB6A31666 /* Widgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Widgets.swift; sourceTree = "<group>"; };
+		40F65748D5ECAD2FA0F5FF08 /* PocketDash.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PocketDash.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		41C14F42FF894C67D62614B6 /* WidgetRender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetRender.swift; sourceTree = "<group>"; };
+		495DA813ACE9B4C0EE937DA5 /* Viewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Viewer.swift; sourceTree = "<group>"; };
+		4F539D7FD5FF6300EB435163 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		67B5822A1038AB058E4A5B89 /* AlertsPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsPage.swift; sourceTree = "<group>"; };
+		79C7C22EB90A805B7EA2693A /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		84B22C5F302BC34FA9F47415 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		8F747C66D62D049987F8A5B9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		90491805285E5D879F08E4A8 /* ServerPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerPage.swift; sourceTree = "<group>"; };
+		919A9D1AAADB3853FA05E8A4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B49B3A5CA1AD4CF11A7F49FD /* StoragePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoragePage.swift; sourceTree = "<group>"; };
+		B67D5F4E299D063B5E886D7D /* GalleryKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryKit.swift; sourceTree = "<group>"; };
+		BB8210B72780A57F4F2C113F /* Extend.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extend.swift; sourceTree = "<group>"; };
+		D49A69D7032CFF1B52582A77 /* WidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetViews.swift; sourceTree = "<group>"; };
+		E4F1B52AE1691B5795CC555A /* GalleriesPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleriesPage.swift; sourceTree = "<group>"; };
+		E62A4464D85A6DFC7670B593 /* PocketDashWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PocketDashWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC749F69490C718998BB6D8E /* HealthPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthPage.swift; sourceTree = "<group>"; };
+		FD35DECC4EB2933DCC6C3B96 /* Reminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		028BE7711D12E2116429129B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				919A9D1AAADB3853FA05E8A4 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		3E434B121D090E9D5862AC88 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				8F747C66D62D049987F8A5B9 /* Info.plist */,
+				3E77D7F30B94400FB6A31666 /* Widgets.swift */,
+				D49A69D7032CFF1B52582A77 /* WidgetViews.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		C4CDD3251C0F723E38B55F03 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				67B5822A1038AB058E4A5B89 /* AlertsPage.swift */,
+				26FFF52EAF4C46B8E5CE707F /* App.swift */,
+				2795055D1F5E0496647D1E14 /* Apps.swift */,
+				84B22C5F302BC34FA9F47415 /* Components.swift */,
+				4F539D7FD5FF6300EB435163 /* Config.swift */,
+				30725DFCDC11D1E171DC23E1 /* Controls.swift */,
+				BB8210B72780A57F4F2C113F /* Extend.swift */,
+				E4F1B52AE1691B5795CC555A /* GalleriesPage.swift */,
+				06ADDC7A965811DC1B78F40D /* GalleryBrowser.swift */,
+				B67D5F4E299D063B5E886D7D /* GalleryKit.swift */,
+				EC749F69490C718998BB6D8E /* HealthPage.swift */,
+				2CFD51EB524C8958B8A40E6C /* Info.plist */,
+				0C5D84E20D8A4444FA14388B /* Power.swift */,
+				FD35DECC4EB2933DCC6C3B96 /* Reminders.swift */,
+				90491805285E5D879F08E4A8 /* ServerPage.swift */,
+				B49B3A5CA1AD4CF11A7F49FD /* StoragePage.swift */,
+				79C7C22EB90A805B7EA2693A /* Store.swift */,
+				495DA813ACE9B4C0EE937DA5 /* Viewer.swift */,
+				41C14F42FF894C67D62614B6 /* WidgetRender.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		CE0BFA73B665EC2F598CA18C = {
+			isa = PBXGroup;
+			children = (
+				028BE7711D12E2116429129B /* Resources */,
+				C4CDD3251C0F723E38B55F03 /* Sources */,
+				3E434B121D090E9D5862AC88 /* Widget */,
+				FDD4F16559742B5022E8E81F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FDD4F16559742B5022E8E81F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				40F65748D5ECAD2FA0F5FF08 /* PocketDash.app */,
+				E62A4464D85A6DFC7670B593 /* PocketDashWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C30FAFBB3E39928D2DA778E4 /* PocketDashWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FEB75151C4A3B156C800582F /* Build configuration list for PBXNativeTarget "PocketDashWidgets" */;
+			buildPhases = (
+				163353B0D3BD03AE8D2DEB47 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PocketDashWidgets;
+			packageProductDependencies = (
+			);
+			productName = PocketDashWidgets;
+			productReference = E62A4464D85A6DFC7670B593 /* PocketDashWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E75A86D548928709D652440D /* PocketDash */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E55CE74FBE32C8AD6EF4BCE /* Build configuration list for PBXNativeTarget "PocketDash" */;
+			buildPhases = (
+				27394E2544FD9529769FFE8A /* Sources */,
+				5EDA186A446A8D010F0A473A /* Resources */,
+				E381D699DC01D3024D09CC31 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F9939F81DB05D923EB59C299 /* PBXTargetDependency */,
+			);
+			name = PocketDash;
+			packageProductDependencies = (
+			);
+			productName = PocketDash;
+			productReference = 40F65748D5ECAD2FA0F5FF08 /* PocketDash.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9F364438849B313C7AE33060 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					C30FAFBB3E39928D2DA778E4 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					E75A86D548928709D652440D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0FA90CE44D28E40AC077A186 /* Build configuration list for PBXProject "PocketDash" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CE0BFA73B665EC2F598CA18C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FDD4F16559742B5022E8E81F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E75A86D548928709D652440D /* PocketDash */,
+				C30FAFBB3E39928D2DA778E4 /* PocketDashWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5EDA186A446A8D010F0A473A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE6274769E09C100CE61326D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		163353B0D3BD03AE8D2DEB47 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC17840763AC47221DE030DF /* Components.swift in Sources */,
+				4209A032C6258436CB8EC522 /* Config.swift in Sources */,
+				BA17DABE468441CE680A7FF1 /* Store.swift in Sources */,
+				2E42A2AAAC5AB5C8A1EF345E /* WidgetViews.swift in Sources */,
+				6BD593B11C9133C6A1C1132E /* Widgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		27394E2544FD9529769FFE8A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBBAB2EDBB264AB5FD78418F /* AlertsPage.swift in Sources */,
+				F087C5C532A2DA7EFB3CB744 /* App.swift in Sources */,
+				7609FB850EE1CD71A8CF1353 /* Apps.swift in Sources */,
+				09070E3E73FD5121D5F0E88D /* Components.swift in Sources */,
+				1E3CBE0BB5E1BDD9B66E2B39 /* Config.swift in Sources */,
+				D28FCA0AE3320E3482E77292 /* Controls.swift in Sources */,
+				EEC5F32979B99762A4E049BD /* Extend.swift in Sources */,
+				7AF6F420CD321F19D4DD379C /* GalleriesPage.swift in Sources */,
+				98EC4379AF89FBB4725C7348 /* GalleryBrowser.swift in Sources */,
+				2FFC252FC9F04E251E2F798D /* GalleryKit.swift in Sources */,
+				8F61C8146AA4BAB85990F2A8 /* HealthPage.swift in Sources */,
+				1EBAC2288610BAAB37199B39 /* Power.swift in Sources */,
+				B0A320187E5D4BC46D02B1EC /* Reminders.swift in Sources */,
+				DA5C0654B7997779EC055174 /* ServerPage.swift in Sources */,
+				D0D28F73DF10007600C8F781 /* StoragePage.swift in Sources */,
+				B6C02827529FD32EFB1A0A82 /* Store.swift in Sources */,
+				A6F0326B50BE4BAEC0151E49 /* Viewer.swift in Sources */,
+				AF71C630711D4D201986AAB9 /* WidgetRender.swift in Sources */,
+				84F91BE82BEA8B09D1833A05 /* WidgetViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F9939F81DB05D923EB59C299 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C30FAFBB3E39928D2DA778E4 /* PocketDashWidgets */;
+			targetProxy = 542E9231F64D6E072066CB4D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1CC202AFD913A066C6C4669B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		25346FCAF9FB7A6C099CD04E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Server;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.pocketdash.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		31105BB9C84CE7F2153A51F3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Server;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Reads your server's dashboard when you're on the home Wi-Fi.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.pocketdash;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		77715303D9EEC2B5FCBDF3FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C485E3468DD3545214A3E93E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Server;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.pocketdash.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C80E682CAFFD894966A07524 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Server;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Reads your server's dashboard when you're on the home Wi-Fi.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.pocketdash;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0FA90CE44D28E40AC077A186 /* Build configuration list for PBXProject "PocketDash" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				77715303D9EEC2B5FCBDF3FD /* Debug */,
+				1CC202AFD913A066C6C4669B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2E55CE74FBE32C8AD6EF4BCE /* Build configuration list for PBXNativeTarget "PocketDash" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31105BB9C84CE7F2153A51F3 /* Debug */,
+				C80E682CAFFD894966A07524 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FEB75151C4A3B156C800582F /* Build configuration list for PBXNativeTarget "PocketDashWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25346FCAF9FB7A6C099CD04E /* Debug */,
+				C485E3468DD3545214A3E93E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9F364438849B313C7AE33060 /* Project object */;
+}
